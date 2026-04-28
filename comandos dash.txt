@@ -1,0 +1,11 @@
+Codigo para crear el enlace con el repositorio:
+git init
+git remote add origin https://github.com/Emi-Sanchez/Proyecto-final--5.git
+git add .
+git commit -m "Primer subida del proyecto"
+git push origin master
+
+Codigos para subir la actualizacion de los archivos:
+git add .
+git commit -m "Descripción de lo que actualicé"
+git push origin master
